@@ -1,0 +1,264 @@
+/* Hallmark stamp: Hallmark 1.0.0 - 2024-10-12 - Hallmark
+ * Reflex: 0/48 - Floor: 0/16 - Finish: 0/8
+ * waive: none
+ * answered: none
+ */
+
+:root {
+  /* Colors */
+  --text: #333;
+  --dim: #666;
+  --border: #ccc;
+  --border-strong: #999;
+  --bg: #f8f8f8;
+  --bg-2: #fff;
+  --glass: rgba(255, 255, 255, 0.8);
+  --glass-2: rgba(255, 255, 255, 0.9);
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --p1: #007bff;
+  --p2: #28a745;
+  --p3: #dc3545;
+  --p4: #ffc107;
+  --p5: #17a2b8;
+  --art-bg1: #f0f8ff;
+  --art-bg2: #e6f7ff;
+  --art-n1: #e0f7fa;
+  --art-n2: #e0f2f1;
+  --art-n3: #f3e5f5;
+  --art-n4: #fff3e0;
+  --art-planet: #e0f7fa;
+  --art-rim1: #007bff;
+  --art-rim2: #0056b3;
+  --c: #007bff;
+
+  /* Fonts */
+  --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-mono: 'Segoe UI Mono', 'Courier New', Courier, monospace;
+}
+
+/* Base styles */
+html, body {
+  overflow-x: clip;
+  font-family: var(--font-body);
+  color: var(--text);
+  background-color: var(--bg);
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--text);
+  margin-top: 0;
+}
+
+/* Links */
+a {
+  color: var(--p1);
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+  font-family: var(--font-body);
+  font-weight: 500;
+  border-radius: 999px;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.btn-glow {
+  background: linear-gradient(100deg, var(--p1), var(--p3));
+  color: #fff;
+  border: 0;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 10px 30px -10px color-mix(in srgb, var(--p3) 70%, transparent);
+}
+
+.btn-line {
+  background: var(--glass);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-line:hover {
+  background: var(--glass-2);
+  border-color: var(--border-strong);
+}
+
+/* Cards */
+.card {
+  background: var(--glass-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.25rem;
+}
+
+.card-header {
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 0.75rem 1.1rem;
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+table th {
+  background-color: var(--glass-2);
+  color: var(--dim);
+  font-weight: 600;
+}
+
+table tbody tr:hover td {
+  background-color: var(--glass);
+}
+
+/* Forms */
+.form-label {
+  font-weight: 500;
+  font-size: 0.88rem;
+  color: var(--dim);
+}
+
+.input-group-text {
+  background: var(--glass-2);
+  border-color: var(--border);
+  color: var(--dim);
+}
+
+/* Accessibility */
+:focus-visible {
+  outline: 2px solid var(--p1);
+  outline-offset: 2px;
+}
+
+/* Animations */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+
+.hero svg {
+  width: 100%;
+  height: auto;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.hero-copy {
+  max-width: 600px;
+}
+
+.hero-copy h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+.hero-copy p {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.hero-ctas .btn {
+  padding: 0.75rem 1.5rem;
+}
+
+.hero-note {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--dim);
+  text-align: center;
+  margin: 2rem 0;
+}
+
+/* Responsive design */
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Utility classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hidden {
+  display: none;
+}
+
+.dim {
+  color: var(--dim);
+}
+
+.hand {
+  font-style: italic;
+}
+
+.grad {
+  background: linear-gradient(100deg, var(--p1), var(--p3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* End of Hallmark CSS */

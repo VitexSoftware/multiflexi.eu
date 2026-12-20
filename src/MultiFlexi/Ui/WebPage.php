@@ -51,6 +51,7 @@ class WebPage extends \Ease\TWB5\WebPage
         $this->includeCss('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css');
         $this->includeCss('css/theme.css?v='.self::ASSET_VERSION);
         $this->includeCss('css/hub.css?v='.self::ASSET_VERSION);
+        $this->includeCss('css/hallmark.css?v='.self::ASSET_VERSION);
         $this->includeJavaScript('js/theme.js?v='.self::ASSET_VERSION);
         $this->container->addTagClass('page-content');
     }
